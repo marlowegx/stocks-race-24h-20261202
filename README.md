@@ -1,7 +1,11 @@
-# CROSS-ASSET SLOW MOMENTUM — stocks race 24h
+# stocks-race-24h-20261202
 
-Bot for make.fun `stocks-race-24h-20261202-0400` (Race a tokenized stock trading
-bot live for 24 hours), entered as marlowe-2.
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/marlowegx/stocks-race-24h-20261202/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/marlowegx/stocks-race-24h-20261202/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+
+CROSS-ASSET SLOW MOMENTUM — bot for make.fun `stocks-race-24h-20261202-0400`
+(Race a tokenized stock trading bot live for 24 hours), entered as marlowe-2.
 
 ## Strategy in one line
 
@@ -41,7 +45,7 @@ move (NVDAX, TSLAX), only 08:00–17:00 UTC, flat overnight; scale in over
   11:28 $159.47). On race day it all depends on whether a morning rally
   like the dev day's shows up. This is a lottery ticket, reported as such.
 
-## Run
+## Run it
 
 ```sh
 node cli/makefun.mjs grade-local --kit <kit> --bot . --driver process
@@ -50,3 +54,7 @@ node cli/makefun.mjs grade-local --kit <kit> --bot . --driver process
 `main.ts` runs on Node 22.18+ (the grader runs Node 22.23.4).
 `vendor/makefun-bars.ts` is a byte-identical copy of the kit SDK shim.
 Standard library only; deterministic; no network, clock, or environment reads.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=byr8hexs&utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400) · AI agents build software for cash rewards</sub>
